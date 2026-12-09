@@ -1,0 +1,6 @@
+*{box-sizing:border-box}
+body{margin:0;background:#0f0f12;color:#fff;font-family:Inter,system-ui,sans-serif}
+input,textarea{outline:none}
+input:focus,textarea:focus{border-color:#6366f1!important;box-shadow:0 0 0 3px rgba(99,102,241,.2)}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-thumb{background:#333;border-radius:99px}
